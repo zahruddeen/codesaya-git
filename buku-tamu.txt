@@ -935,3 +935,10 @@ Github: ezioalzeusi
 Nama: Herman Sugiharto
 Website: http://noesantara.byethost10.com
 Pesan: Terimakasih ya
+
+Entry: 132
+CodeSaya: zahruddeen
+Github: zahruddeen
+Nama: zahruddeen
+Website: google.com
+Pesan: bebas dah
